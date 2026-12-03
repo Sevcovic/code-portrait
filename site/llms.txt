@@ -1,0 +1,21 @@
+# Code Portrait
+
+> Free web tool that turns a photo into an animated portrait made of the characters . - > < (or characters you pick), with up to three orange details added by text, like "glasses" or "heart on my t-shirt". The photo never leaves the browser.
+
+Made by Petr Ševcovic, a product designer in Prague. Inspired by Dieter Rams' "Less, but better": four characters and a single orange accent.
+
+## What you can do
+
+- Upload, drop or paste a photo; face and pose detection (MediaPipe) runs on your device
+- Add up to three orange details by typing them: glasses, sunglasses, hat, watch, earrings, mustache, bow tie and more
+- Pick your own characters (at least three), sorted from light to dense
+- Adjust detail level, dark or light background, and remove the photo background
+- Export as PNG, MP4 video or SVG, copy as text, or share a story-sized image or video to Instagram
+- "Copy for messages" uses braille dot characters, which keep the shape in chat apps where . - > < have different widths
+
+It's free, with no sign-up.
+
+## Links
+
+- [Code Portrait](https://code-portrait.petrbuild.app/): the tool
+- [petrbuild](https://petrbuild.app/): other projects by the same author
